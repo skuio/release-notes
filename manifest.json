@@ -1,0 +1,51 @@
+{
+  "last_updated": "2025-11-21T21:38:39.435Z",
+  "version": "1.0",
+  "total_releases": 4,
+  "release_notes": [
+    {
+      "id": "2025-07-01-2025-09-30",
+      "title": "SKU.io Release Notes",
+      "period": "July 1 - September 30, 2025",
+      "file": "2025-07-01_2025-09-30_release-notes.md",
+      "summary": "Period:",
+      "start_date": "2025-07-01",
+      "end_date": "2025-09-30",
+      "published_date": "2025-11-21T21:38:39.436Z",
+      "url": "https://raw.githubusercontent.com/skuio/release-notes/main/2025-07-01_2025-09-30_release-notes.md"
+    },
+    {
+      "id": "2025-04-01-2025-06-30",
+      "title": "SKU.io Release Notes",
+      "period": "April 1 - June 30, 2025",
+      "file": "2025-04-01_2025-06-30_release-notes.md",
+      "summary": "Period:",
+      "start_date": "2025-04-01",
+      "end_date": "2025-06-30",
+      "published_date": "2025-11-21T21:38:39.436Z",
+      "url": "https://raw.githubusercontent.com/skuio/release-notes/main/2025-04-01_2025-06-30_release-notes.md"
+    },
+    {
+      "id": "2025-01-01-2025-03-31",
+      "title": "SKU.io Release Notes",
+      "period": "January 1 - March 31, 2025",
+      "file": "2025-01-01_2025-03-31_release-notes.md",
+      "summary": "Period:",
+      "start_date": "2025-01-01",
+      "end_date": "2025-03-31",
+      "published_date": "2025-11-21T21:38:39.436Z",
+      "url": "https://raw.githubusercontent.com/skuio/release-notes/main/2025-01-01_2025-03-31_release-notes.md"
+    },
+    {
+      "id": "2024-09-01-2024-12-31",
+      "title": "SKU.io Release Notes",
+      "period": "September 1 - December 31, 2024",
+      "file": "2024-09-01_2024-12-31_release-notes.md",
+      "summary": "Period:",
+      "start_date": "2024-09-01",
+      "end_date": "2024-12-31",
+      "published_date": "2025-11-21T21:38:39.436Z",
+      "url": "https://raw.githubusercontent.com/skuio/release-notes/main/2024-09-01_2024-12-31_release-notes.md"
+    }
+  ]
+}
